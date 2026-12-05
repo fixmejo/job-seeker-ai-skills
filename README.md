@@ -1,6 +1,6 @@
-<div align="center">
+</div>
+<img width="1672" height="941" alt="1000329806" src="https://github.com/user-attachments/assets/0975b676-1a6d-47c7-95d8-b736ee0cf308" />
 
-![Fixmejo Job Seekers Skills for Claude AI, Codex and Claude Code](banner.png)
 
 # Job Seeker AI Skills
 
@@ -326,4 +326,3 @@ Released under the **MIT License**. See [LICENSE](LICENSE).
 
 **Created by FixMeJo Recruitment and Employment Company, India | Founder and CEO: Yashwanthan MJ | [Instagram @yashwanthan.mj](https://www.instagram.com/yashwanthan.mj/)**
 
-</div>
